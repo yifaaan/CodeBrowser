@@ -4,7 +4,6 @@ CMake and C++23 project initialized with vcpkg manifest mode.
 
 ## Layout
 
-Folders use GacUI-style PascalCase names:
 
 ```text
 Source/Core
