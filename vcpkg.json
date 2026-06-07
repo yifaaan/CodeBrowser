@@ -1,0 +1,12 @@
+{
+  "name": "codebrowser",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "ada-url",
+    "cli11",
+    "cpr",
+    "lexbor",
+    "nlohmann-json",
+    "spdlog"
+  ]
+}
